@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/courses-with-filter/static/css/main.80ba660b.css",
+    "main.js": "/courses-with-filter/static/js/main.cfe930fd.js",
+    "index.html": "/courses-with-filter/index.html",
+    "main.80ba660b.css.map": "/courses-with-filter/static/css/main.80ba660b.css.map",
+    "main.cfe930fd.js.map": "/courses-with-filter/static/js/main.cfe930fd.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.80ba660b.css",
+    "static/js/main.cfe930fd.js"
+  ]
+}
